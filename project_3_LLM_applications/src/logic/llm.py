@@ -15,8 +15,8 @@ llm = Llama(
 )
 
 # 2. Cargar prompts desde archivos externos
-system_prompt = cargar_texto("prompts/system.md")
-user_prompt = cargar_texto("prompts/user_task.md")
+system_prompt = cargar_texto(r"C:\repositorios_github\python-portfolio\project_3_LLM_applications\prompts\system_prompt.md")
+user_prompt = cargar_texto(r"C:\repositorios_github\python-portfolio\project_3_LLM_applications\prompts\user_prompt.md")
 
 # 3. Estructurar la conversación de forma agnóstica al modelo
 mensajes = [
