@@ -1,0 +1,1 @@
+Document the structure of your code (logic/ vs user_interface/), which inference engine you are using (local with GGUF or API), and the data flow from the moment the user types in the console until they get a response.

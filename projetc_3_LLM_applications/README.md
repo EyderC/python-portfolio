@@ -1,1 +1,0 @@
-This repo is for exploring new applications using LLMs as an inference engine.
